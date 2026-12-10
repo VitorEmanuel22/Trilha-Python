@@ -91,3 +91,21 @@ print(type(idade_int))
 
 # !!ERRO!! nome_convertido = float(primeiro_nome_pessoa)
 # ValueError: could not convert string to float: 'Nicolas'
+
+# Função input: a função built input  é utilizada quando queremos ler dados de entrada padrão (teclado). Ela recebe um argumento do tipo string, que é exibido para o usuário na saída (tela). A função lê a entrada, converte para string e retorna o valo.
+
+a = float(input("Digite um número "))
+b = float(input("Digite outro número "))
+print(a + b)
+print(type(a))
+
+nome = input("Digite um nome: ") #já vem automaticamente em string! ^^
+
+# Função print: a função buildin print é utilizada quando queremos exebir dados na saída (tela). Ela recebe um argumento obrigatório de tipo varargs de objetos e 4 argumentos opcionais (sep, end, file, flush). Todos os objetos são convertidos para string, separados por sep e terminados por end. A sting final é exebida para o usuário.
+
+palavra1 = "Roberto"
+palavra2 = "Barbosa"
+
+print(palavra1, palavra2)
+print(palavra1, palavra2, end = "...\n")
+print(palavra1, palavra2, sep = "#")
