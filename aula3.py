@@ -92,3 +92,63 @@ print(pizza)
 #atribução com exponenciação
 pizza **= 5
 print(pizza)
+
+# Operadores Lógicos são operadores utilizados em conjunto com os operadores de comparação para montar uma espressão lógica quando um operador de comparção é utilizado o resultado retornado é um boleando, dessa forma podemos combinar operadores de comparação com os operadores lógicos.
+
+saldo = 1000
+saque = 200
+limite = 100
+
+saldo >= saque #True!!! -> valor boleando
+saque <= limite #False!!!
+
+# Operador E (and)
+
+saldo >= saque and saque <= limite
+#Isso é False, já que o segundo fato e False, então tudo é False.
+
+# Operador OU (or)
+
+saldo >= saque or saque <= limite
+#Isso é True, já que apenas um dos fatos tem que ser True para o conjunto ser True.
+
+# Operador Negação (not)
+
+contatos_emergencia = []
+contatos_emergencia2 = ["Nicolas", "1199999"]
+
+not 1000 > 1500
+not contatos_emergencia
+not "saque 1256;"
+not ""
+
+print("-////TABELA DA VERDADE////-")
+print(True and True) #True!!
+print(True or True) #True!!
+print(True and False) #False!!
+print(True or False) #True!!
+print(False and False) #False!!
+print(False or False) #False!!
+
+# Operadores de Identidade são operadores utilizados para comparar se os dois objetos testados ocupam a mesma posição memória
+
+bola = "tomas variável"
+variavel = "tomas"
+saldo, limite = 200, 200
+
+variavel is bola #False!!
+variavel is not bola #True!!
+saldo is limite #True!!
+
+# Operadores de Associação
+# São operadores utilizados para verificar se um objeto está presente na sequência
+
+curso = "Curso de Python"
+frutas = ["laranja", "uva", "limão"]
+saques = [1500,100]
+
+"Python" in curso #False!! #Infelizmente essa merda era true
+"maçã" not in frutas #True!!
+"uva" in frutas #True!!
+200 in saques #False!!
+100 in saques #True!!
